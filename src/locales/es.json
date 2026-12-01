@@ -28,24 +28,23 @@
     "title": "SOBRE MI",
     "role": "¡Encantada de conocerte! Soy María",
     "descriptionOne": "Soy desarrolladora Frontend y me encanta transformar ideas en diseños funcionales y bien pensados. Creo interfaces atractivas y con sentido.",
-    "descriptionTwo": "Siempre curiosa, siempre aprendiendo y, de vez en cuando, resolviendo algún que otro bug."
-  },
-  "projects": {
-    "projectsMainTitle": "PROYECTOS",
-    "projMainTitle": "Main Title",
-    "projYear": "2026",
-    "projIntro": "Introductory paragraph",
-    "projTechStackList": "Tech • stack • list"
-  },
-  "otherPro": {
-    "proMainTitle": "OTROS PROYECTOS"
-  },
-  "cv": {
-    "cvTitle": "Cv",
-    "cvContInfo": "Contacto",
-    "cvEducation": "Educación",
-    "cvExperience": "Experiencia",
-    "cvSkills": "Habilidades",
-    "cvButtonDown": "Descargar"
+    "descriptionTwo": "Siempre curiosa, siempre aprendiendo y, de vez en cuando, resolviendo algún que otro bug.",
+    "techStack": {
+      "title": "Tecnologías",
+      "skills": {
+        "frontend": {
+          "title": "Frontend",
+          "items": ["Vue 3", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind"]
+        },
+        "tools": {
+          "title": "Herramientas",
+          "items": ["Git", "GitHub", "Linux", "Figma", "Trello", "Notion"]
+        },
+        "currentlyLearning": {
+          "title": "Actualmente Aprendiendo",
+          "items": ["React", "Next.js", "SQL"]
+        }
+      }
+    }
   }
 }

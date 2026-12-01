@@ -1,15 +1,16 @@
 <script setup lang="ts">
 import AboutTitle from '@/components/AboutTitle.vue'
 import Container from '@/components/Container.vue'
+import TechStack from '@/components/TechStack.vue'
 </script>
 
 <template>
   <Container>
     <div
       id="about"
-      class="w-full max-w-[1100px] px-3 mb-14 sm:pt-[50px] md:pt-[100px] flex flex-wrap gap-14"
+      class="w-full max-w-[1100px] px-3 mb-14 sm:pt-[50px] md:pt-[100px] flex flex-col md:flex-row md:items-start gap-12 md:gap-16"
     >
-      <div class="w-full max-w-[550px]">
+      <div class="w-full md:flex-1 md:min-w-0">
         <AboutTitle />
         <div>
           <p
@@ -24,7 +25,10 @@ import Container from '@/components/Container.vue'
           </p>
         </div>
       </div>
-      <div></div>
+
+      <div class="w-full md:flex-1 md:min-w-0">
+        <TechStack />
+      </div>
     </div>
   </Container>
 </template>

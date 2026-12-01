@@ -27,24 +27,23 @@
     "title": "ABOUT ME",
     "role": "Nice to meet you, I'm Maria",
     "descriptionOne": "I'm a Frontend Developer who loves turning ideas into functional, thoughtful designs. I create interfaces that look great and make sense.",
-    "descriptionTwo": "Always curious, always learning, and occasionally debugging my way through new challenges."
-  },
-  "projects": {
-    "projectsMainTitle": "PROJECTS",
-    "projMainTitle": "Main Title",
-    "projYear": "2026",
-    "projIntro": "Introductory paragraph",
-    "projTechStackList": "Tech • stack • list"
-  },
-  "otherPro": {
-    "proMainTitle": "OTHER PROJECTS"
-  },
-  "cv": {
-    "cvTitle": "Cv",
-    "cvContInfo": "Contact",
-    "cvEducation": "Education",
-    "cvExperience": "Experience",
-    "cvSkills": "Skills",
-    "cvButtonDown": "Download"
+    "descriptionTwo": "Always curious, always learning, and occasionally debugging my way through new challenges.",
+    "techStack": {
+      "title": "Tech Stack",
+      "skills": {
+        "frontend": {
+          "title": "Frontend",
+          "items": ["Vue 3", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind"]
+        },
+        "tools": {
+          "title": "Tools",
+          "items": ["Git", "GitHub", "Linux", "Figma", "Trello", "Notion"]
+        },
+        "currentlyLearning": {
+          "title": "Currently Learning",
+          "items": ["React", "Next.js", "SQL"]
+        }
+      }
+    }
   }
 }
