@@ -9,7 +9,9 @@ defineProps<{
 <template>
   <div class="flex flex-col gap-1 my-6">
     <div>
-      <h2 class="text-xl font-semibold tracking-[0.8px]">
+      <h2
+        class="text-xl font-semibold tracking-[0.8px] text-text-secondary-light dark:text-text-secondary-dark"
+      >
         {{ $t(`about.techStack.skills.${category}.title`) }}
       </h2>
     </div>
