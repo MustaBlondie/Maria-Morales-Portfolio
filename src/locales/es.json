@@ -44,7 +44,10 @@
           "title": "Actualmente Aprendiendo",
           "items": ["React", "Next.js", "SQL"]
         }
-      }
+      },
+      "languagesTitle": "Idiomas",
+      "spanish": "Español (Nativo)",
+      "english": "Inglés (B2)"
     }
   }
 }
