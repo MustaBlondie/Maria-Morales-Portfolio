@@ -31,8 +31,8 @@ import HeroTitle from './HeroTitle.vue'
       </div>
 
       <div class="mt-[50px] flex gap-4 md:gap-8">
-        <BaseButton :text="$t('buttons.viewProjects')" />
-        <BaseButton :text="$t('buttons.contact')" variant="outline" />
+        <BaseButton :text="$t('buttons.viewProjects')" href="#projects" />
+        <BaseButton :text="$t('buttons.contact')" href="#contact" variant="outline" />
       </div>
     </div>
 

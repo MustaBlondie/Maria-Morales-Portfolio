@@ -12,7 +12,7 @@ withDefaults(defineProps<Props>(), {
 </script>
 
 <template>
-  <button
+  <a
     class="flex-auto min-w-0 basis-auto md:flex-none md:w-[259px] text-xs md:text-[16px] tracking-[0.05em] px-2 py-3 text-center inline-flex items-center justify-center gap-2"
     :class="
       variant === 'primary'
@@ -23,5 +23,5 @@ withDefaults(defineProps<Props>(), {
     <span class="min-w-0">{{ text }}</span>
 
     <Icon v-if="variant === 'primary'" icon="akar-icons:arrow-right" class="shrink-0" />
-  </button>
+  </a>
 </template>
