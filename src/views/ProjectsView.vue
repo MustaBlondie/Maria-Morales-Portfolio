@@ -1,6 +1,20 @@
 <script setup lang="ts">
 import Container from '@/components/Container.vue'
+import ProjectsTitle from '@/components/ProjectsTitle.vue'
 </script>
 <template>
-  <Container> <p>In construction</p> </Container>
+  <Container>
+    <div class="w-full max-w-[1100px] px-3 sm:pt-[50px] md:pt-[100px] flex flex-col gap-5">
+      <div>
+        <ProjectsTitle />
+        <div class="md:w-[600px]">
+          <p
+            class="mb-4 text-[16px] md:text-[18px] tracking-[0.15em] text-text-secondary-light dark:text-text-secondary-dark"
+          >
+            {{ $t('projects.description') }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </Container>
 </template>

@@ -49,5 +49,10 @@
       "english": "English (B2)",
       "buttonContact": "I’m open to remote opportunities\n and collaborations!"
     }
+  },
+  "projects": {
+    "projectsTitle": "MY WORKS",
+    "subtitle": "Selected Projects",
+    "description": "Here are some of the projects I’ve built. Each one helped me improve my skills and explore new technologies."
   }
 }

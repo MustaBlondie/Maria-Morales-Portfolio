@@ -50,5 +50,10 @@
       "english": "Inglés (B2)",
       "buttonContact": "¡Disponible para oportunidades remotas\n y nuevas colaboraciones!"
     }
+  },
+  "projects": {
+    "projectsTitle": "MIS PROYECTOS",
+    "subtitle": "Proyectos Seleccionados",
+    "description": "Aquí están algunos de los proyectos que he construido. Cada uno me ayudó a mejorar mis habilidades y explorar nuevas tecnologías."
   }
 }

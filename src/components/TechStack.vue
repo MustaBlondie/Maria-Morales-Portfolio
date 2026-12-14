@@ -19,10 +19,11 @@ const { borderClass } = useThemeBorder()
     <div class="w-full border-t" :class="borderClass"></div>
     <LanguagesSkills />
 
-    <div class="w-full mt-4">
+    <div class="mt-7">
       <a
         href="#contact"
-        class="flex justify-around items-center py-2 md:py-3 px-3 md:px-4 border rounded whitespace-pre-line text-sm md:text-base"
+        class="flex w-fit items-center gap-3 py-2 md:py-3 px-3 md:px-4 border rounded whitespace-pre-line text-sm md:text-base"
+        :class="borderClass"
       >
         <Icon icon="bi:stars" class="text-xl md:text-3xl" />
         {{ $t('about.techStack.buttonContact') }}

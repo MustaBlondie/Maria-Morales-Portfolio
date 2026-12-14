@@ -12,8 +12,8 @@ import CvView from './views/CvView.vue'
   >
     <HomeView />
     <AboutView />
-    <CvView />
     <ProjectsView />
     <ContactView />
+    <CvView />
   </div>
 </template>
