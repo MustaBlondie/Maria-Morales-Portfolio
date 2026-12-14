@@ -22,7 +22,7 @@ const { borderClass } = useThemeBorder()
     <div class="mt-7">
       <a
         href="#contact"
-        class="flex w-fit items-center gap-3 py-2 md:py-3 px-3 md:px-4 border rounded whitespace-pre-line text-sm md:text-base"
+        class="flex w-fit mx-auto md:mx-0 items-center gap-4 py-2 md:py-3 px-3 md:px-4 border rounded whitespace-pre-line text-sm md:text-base text-text-secondary-light dark:text-text-secondary-dark"
         :class="borderClass"
       >
         <Icon icon="bi:stars" class="text-xl md:text-3xl" />
