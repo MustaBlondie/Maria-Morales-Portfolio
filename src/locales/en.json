@@ -53,6 +53,15 @@
   "projects": {
     "projectsTitle": "MY WORKS",
     "subtitle": "Selected Projects",
-    "description": "Here are some of the projects I’ve built. Each one helped me improve my skills and explore new technologies."
+    "description": "Here are some of the projects I’ve built. Each one helped me improve my skills and explore new technologies.",
+    "linkCardGithub": "View Code",
+    "linkCardLive": "View Demo",
+    "ProjectCard": {
+      "OdinRecipes": {
+        "title": "Odin Recipes",
+        "description": "An online recipe website featuring Venezuelan and international dishes, built with Vue 3 and TypeScript.",
+        "imageAlt": "Odin Recipes main website page."
+      }
+    }
   }
 }

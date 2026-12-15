@@ -1,10 +1,15 @@
 <script setup lang="ts">
 import Container from '@/components/Container.vue'
+import ProjectCard from '@/components/ProjectCard.vue'
+import { projects } from '@/data/projects'
 import ProjectsTitle from '@/components/ProjectsTitle.vue'
 </script>
 <template>
   <Container>
-    <div class="w-full max-w-[1100px] px-3 sm:pt-[50px] md:pt-[100px] flex flex-col gap-5">
+    <div
+      id="projects"
+      class="w-full max-w-[1100px] px-3 sm:pt-[50px] md:pt-[100px] flex flex-col gap-5"
+    >
       <div>
         <ProjectsTitle />
         <div class="md:w-[600px]">
@@ -14,6 +19,9 @@ import ProjectsTitle from '@/components/ProjectsTitle.vue'
             {{ $t('projects.description') }}
           </p>
         </div>
+      </div>
+      <div class="flex flex-col gap-5 md:flex-row md:flex-wrap md:gap-8">
+        <ProjectCard v-for="project in projects" :key="project.id" :project="project" />
       </div>
     </div>
   </Container>
