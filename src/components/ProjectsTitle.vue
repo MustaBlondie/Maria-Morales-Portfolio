@@ -3,5 +3,5 @@ import Title from './Title.vue'
 </script>
 
 <template>
-  <Title :greeting="$t('projects.projectsTitle')" :role="$t('projects.subtitle')" />
+  <Title :greeting="$t('projects.title')" :role="$t('projects.subtitle')" />
 </template>

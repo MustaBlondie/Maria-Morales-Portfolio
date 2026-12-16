@@ -13,7 +13,7 @@ withDefaults(defineProps<Props>(), {
 
 <template>
   <div>
-    <div class="flex items-baseline gap-5 md:gap-3">
+    <div class="flex items-baseline gap-4 md:gap-3">
       <h1
         class="pb-2 text-[16px] sm:text-[18px] md:text-[24px] uppercase font-medium tracking-[0.10em] md:tracking-[0.15em]"
       >

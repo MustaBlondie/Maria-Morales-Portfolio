@@ -3,7 +3,6 @@ import AboutView from './views/AboutView.vue'
 import ContactView from './views/ContactView.vue'
 import HomeView from './views/HomeView.vue'
 import ProjectsView from './views/ProjectsView.vue'
-import CvView from './views/CvView.vue'
 </script>
 
 <template>
@@ -14,6 +13,5 @@ import CvView from './views/CvView.vue'
     <AboutView />
     <ProjectsView />
     <ContactView />
-    <CvView />
   </div>
 </template>
