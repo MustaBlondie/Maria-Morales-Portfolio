@@ -64,8 +64,16 @@
     }
   },
   "contact": {
-    "title": "HABLEMOS",
+    "title": "Contáctame",
     "subtitle": "Creemos algo juntos",
-    "description": "Estoy abierta a nuevas oportunidades, colaboraciones y proyectos interesantes. Si tienes alguna idea o propuesta, no dudes en escribirme. ¡Me encantará saber de ti!"
+    "description": "Estoy abierta a nuevas oportunidades, colaboraciones y proyectos interesantes. Si tienes alguna idea o propuesta, no dudes en escribirme. ¡Me encantará saber de ti!",
+    "formTitle": "Hablemos",
+    "formName": "Nombre",
+    "formEmail": "Email",
+    "formMessage": "Mensaje",
+    "formSubmit": "Enviar Mensaje",
+    "formIsSubmitting": "Enviando...",
+    "formSuccess": "¡Gracias! Tu mensaje ha sido enviado.",
+    "formError": "No se pudo enviar el mensaje. Inténtalo nuevamente."
   }
 }

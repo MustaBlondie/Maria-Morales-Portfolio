@@ -67,6 +67,14 @@
   "contact": {
     "title": "GET IN TOUCH",
     "subtitle": "Let’s build something",
-    "description": "I’m open to new opportunities, collaborations and interesting projects. Feel free to reach out - I’d like to heart from you!"
+    "description": "I’m open to new opportunities, collaborations and interesting projects. Feel free to reach out - I’d like to heart from you!",
+    "formTitle": "Let's Talk",
+    "formName": "Name",
+    "formEmail": "Email",
+    "formMessage": "Message",
+    "formSubmit": "Send Message",
+    "formIsSubmitting": "Sending...",
+    "formSuccess": "Thank you! Your message has been sent.",
+    "formError": "Your message could not be sent. Please try again."
   }
 }

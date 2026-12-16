@@ -1,8 +1,8 @@
 <script setup lang="ts">
 interface Props {
-  greeting: string
+  greeting?: string
   name?: string
-  role: string
+  role?: string
   showDecorativeLines?: boolean
 }
 
@@ -14,11 +14,11 @@ withDefaults(defineProps<Props>(), {
 <template>
   <div>
     <div class="flex items-baseline gap-4 md:gap-3">
-      <h1
-        class="pb-2 text-[16px] sm:text-[18px] md:text-[24px] uppercase font-medium tracking-[0.10em] md:tracking-[0.15em]"
+      <h2
+        class="pb-2 text-[16px] sm:text-[18px] md:text-[24px] uppercase font-semibold tracking-[0.08em] md:tracking-[0.10em]"
       >
         {{ greeting }} {{ name }}
-      </h1>
+      </h2>
 
       <!-- Líneas decorativas -->
       <div v-if="showDecorativeLines" class="relative top-[-3px] w-24 shrink-0" aria-hidden="true">
