@@ -21,6 +21,14 @@
   font-style: normal;
   font-display: swap;
 }
+
+@font-face {
+  font-display: swap;
+  font-family: 'Just Another Hand';
+  font-style: normal;
+  font-weight: 400;
+  src: url('@/assets/fonts/just-another-hand-v21-latin-regular.woff2') format('woff2');
+}
 body {
   font-family: 'Roboto Slab', serif;
 }

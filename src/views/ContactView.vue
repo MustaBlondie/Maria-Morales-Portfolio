@@ -82,6 +82,13 @@ async function handleSubmit() {
             {{ $t('contact.description') }}
           </p>
         </div>
+        <div class="flex justify-end px-5 mt-4 md:mt-10">
+          <h3
+            class="whitespace-pre-line text-[40px] leading-[0.85] font-hand tracking-[0.07em] inline-block -rotate-[20deg]"
+          >
+            {{ $t('contact.phrase') }}
+          </h3>
+        </div>
       </div>
       <div
         class="w-[calc(100%-2rem)] max-w-[450px] border rounded mx-auto my-4 px-5 py-3 md:px-5 md:py-4"

@@ -32,6 +32,7 @@ export default {
       },
       fontFamily: {
         roboto: ['Roboto Slab', 'serif'],
+        hand: ['Just Another Hand', 'cursive'],
       },
       screens: {
         900: '900px', //
