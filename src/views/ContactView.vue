@@ -5,6 +5,7 @@ import Container from '@/components/Container.vue'
 import ContactTitle from '@/components/ContactTitle.vue'
 import { useThemeBorder } from '@/composables/useThemeBorder.ts'
 import Title from '@/components/Title.vue'
+import { Icon } from '@iconify/vue'
 
 const { t } = useI18n()
 const { borderClass } = useThemeBorder()
@@ -147,9 +148,10 @@ async function handleSubmit() {
           <button
             type="submit"
             :disabled="isSubmitting"
-            class="font-medium md:text-[20px] tracking-[0.12em]"
+            class="w-full inline-flex items-center justify-center gap-2 px-2 py-3 text-[16px] md:text-[20px] tracking-[0.05em] bg-btn-bg-light dark:bg-btn-bg-dark text-text-secondary-dark dark:text-text-secondary-light disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {{ isSubmitting ? $t('contact.formIsSubmitting') : $t('contact.formSubmit') }}
+            <Icon icon="akar-icons:arrow-right" class="shrink-0" />
           </button>
 
           <p v-if="feedback" role="status" aria-live="polite">
