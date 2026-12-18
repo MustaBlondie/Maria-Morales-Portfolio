@@ -61,7 +61,8 @@
         "description": "Una web online de recetas venezolanas y mundiales desarrollada con Vue 3 y TypeScript.",
         "imageAlt": "Página principal de Odin Recipes"
       }
-    }
+    },
+    "moreProjects": "¡Más proyectos por descubrir!"
   },
   "contact": {
     "title": "Contáctame",

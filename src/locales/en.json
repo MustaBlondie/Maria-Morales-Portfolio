@@ -62,7 +62,8 @@
         "description": "An online recipe website featuring Venezuelan and international dishes, built with Vue 3 and TypeScript.",
         "imageAlt": "Odin Recipes main website page."
       }
-    }
+    },
+    "moreProjects": "More projects coming soon!"
   },
   "contact": {
     "title": "GET IN TOUCH",

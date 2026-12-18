@@ -71,7 +71,7 @@ async function handleSubmit() {
   <Container>
     <div
       id="contact"
-      class="w-full max-w-[1100px] px-3 mt-16 flex flex-col items-center md:flex-row gap-6 md:gap-12"
+      class="w-full max-w-[1100px] px-3 md:py-16 flex flex-col items-center md:flex-row gap-6 md:gap-12"
     >
       <div class="md:w-[550px]">
         <ContactTitle />
@@ -81,13 +81,6 @@ async function handleSubmit() {
           >
             {{ $t('contact.description') }}
           </p>
-        </div>
-        <div class="flex justify-end px-5 mt-4 md:mt-10">
-          <h3
-            class="whitespace-pre-line text-[40px] leading-[0.85] font-hand tracking-[0.07em] inline-block -rotate-[20deg]"
-          >
-            {{ $t('contact.phrase') }}
-          </h3>
         </div>
       </div>
       <div
