@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import AboutView from './views/AboutView.vue'
 import ContactView from './views/ContactView.vue'
+import FooterView from './views/FooterView.vue'
 import HomeView from './views/HomeView.vue'
 import ProjectsView from './views/ProjectsView.vue'
 </script>
@@ -13,5 +14,6 @@ import ProjectsView from './views/ProjectsView.vue'
     <AboutView />
     <ProjectsView />
     <ContactView />
+    <FooterView />
   </div>
 </template>
