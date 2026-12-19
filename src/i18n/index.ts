@@ -7,6 +7,7 @@ const locale = ['en', 'es'].includes(savedLocale) ? savedLocale : 'en'
 
 const i18n = createI18n({
   legacy: false,
+  globalInjection: true,
   locale: locale,
   fallbackLocale: 'en',
   messages: { en, es },
