@@ -81,6 +81,12 @@
   },
   "footer": {
     "initials": "MM.",
-    "footerPhraseHome": "Frontend Developer\n con domicilio en la \n Tierra"
+    "footerPhraseHome": "Frontend Developer \n based in the Planet \n Earth",
+    "footerHome": "Home",
+    "footerAbout": "About",
+    "footerProjects": "Projects",
+    "footerContact": "Contact",
+    "mediaLinksTitle": "LET’S CONNECT",
+    "thankPhrase": "Thanks \n for being \n here!"
   }
 }
