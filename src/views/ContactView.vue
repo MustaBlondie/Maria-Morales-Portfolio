@@ -71,7 +71,7 @@ async function handleSubmit() {
   <Container>
     <section
       id="contact"
-      class="w-full max-w-[1100px] px-3 md:py-16 flex flex-col items-center md:flex-row gap-6 md:gap-12"
+      class="w-full max-w-[1100px] px-3 md:py-16 flex flex-col items-center md:flex-row gap-6 md:gap-12 scroll-mt-24"
     >
       <div class="md:w-[550px]">
         <ContactTitle />

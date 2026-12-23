@@ -9,7 +9,7 @@ import { Icon } from '@iconify/vue'
   <Container>
     <section
       id="projects"
-      class="w-full max-w-[1100px] px-3 mb-20 sm:pt-[50px] md:pt-[100px] flex flex-col gap-5"
+      class="w-full max-w-[1100px] px-3 mb-20 sm:pt-[50px] md:pt-[100px] flex flex-col gap-5 scroll-mt-24"
     >
       <div>
         <ProjectsTitle />

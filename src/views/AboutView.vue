@@ -8,7 +8,7 @@ import TechStack from '@/components/TechStack.vue'
   <Container>
     <section
       id="about"
-      class="w-full max-w-[1100px] px-3 mb-14 sm:pt-[50px] md:pt-[100px] flex flex-col md:flex-row md:items-start gap-12 md:gap-16"
+      class="w-full max-w-[1100px] px-3 mb-14 sm:pt-[50px] md:pt-[100px] flex flex-col md:flex-row md:items-start gap-12 md:gap-16 scroll-mt-24"
     >
       <div class="w-full md:flex-1 md:min-w-0">
         <AboutTitle />
