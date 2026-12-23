@@ -6,7 +6,7 @@ import TechStack from '@/components/TechStack.vue'
 
 <template>
   <Container>
-    <div
+    <section
       id="about"
       class="w-full max-w-[1100px] px-3 mb-14 sm:pt-[50px] md:pt-[100px] flex flex-col md:flex-row md:items-start gap-12 md:gap-16"
     >
@@ -29,6 +29,6 @@ import TechStack from '@/components/TechStack.vue'
       <div class="w-full md:flex-1 md:min-w-0">
         <TechStack />
       </div>
-    </div>
+    </section>
   </Container>
 </template>

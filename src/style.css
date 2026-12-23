@@ -9,3 +9,8 @@
 html {
   scroll-behavior: smooth;
 }
+html,
+body,
+#app {
+  min-height: 100%;
+}

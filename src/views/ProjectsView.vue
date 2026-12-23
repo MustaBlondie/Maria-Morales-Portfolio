@@ -7,7 +7,7 @@ import { Icon } from '@iconify/vue'
 </script>
 <template>
   <Container>
-    <div
+    <section
       id="projects"
       class="w-full max-w-[1100px] px-3 mb-20 sm:pt-[50px] md:pt-[100px] flex flex-col gap-5"
     >
@@ -38,6 +38,6 @@ import { Icon } from '@iconify/vue'
 
         <Icon icon="boxicons:sparkle-filled" class="shrink-0 text-[20px] md:text-[30px]" />
       </div>
-    </div>
+    </section>
   </Container>
 </template>

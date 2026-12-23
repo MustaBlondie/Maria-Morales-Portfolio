@@ -9,6 +9,7 @@
     "sendMessage": "ENVIAR MENSAJE"
   },
   "nav": {
+    "mainNavigation": "Navegación principal",
     "home": "INICIO",
     "about": "SOBRE MI",
     "projects": "PROYECTOS",
@@ -85,6 +86,10 @@
     "footerAbout": "Sobre Mi",
     "footerProjects": "Proyectos",
     "footerContact": "Contacto",
-    "mediaLinksTitle": "HABLEMOS"
+    "mediaLinksTitle": "HABLEMOS",
+    "thankPhrase": "¡Gracias \n por estar \n aquí!",
+    "rights": "Todos los derechos reservados. ",
+    "name": "Maria Morales",
+    "navigationLabel": "Navegación del pie de página"
   }
 }

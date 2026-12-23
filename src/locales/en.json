@@ -9,6 +9,7 @@
     "sendMessage": "SEND MESSAGE"
   },
   "nav": {
+    "mainNavigation": "Main navigation",
     "home": "HOME",
     "about": "ABOUT",
     "projects": "PROJECTS",
@@ -87,6 +88,9 @@
     "footerProjects": "Projects",
     "footerContact": "Contact",
     "mediaLinksTitle": "LET’S CONNECT",
-    "thankPhrase": "Thanks \n for being \n here!"
+    "thankPhrase": "Thanks \n for being \n here!",
+    "rights": "All rights reserved. ",
+    "name": "Maria Morales",
+    "navigationLabel": "Footer navigation"
   }
 }

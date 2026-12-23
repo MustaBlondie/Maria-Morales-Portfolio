@@ -4,13 +4,15 @@ import { Icon } from '@iconify/vue'
 import { useThemeBorder } from '@/composables/useThemeBorder.ts'
 
 const { borderClass } = useThemeBorder()
+
+const currentYear: number = new Date().getFullYear()
 </script>
 
 <template>
   <Container>
-    <div class="w-full max-w-[1100px] px-3">
+    <footer class="w-full max-w-[1100px] px-3 pb-7">
       <div
-        class="flex flex-col md:justify-around md:items-stretch md:flex-row pt-6 md:pt-20 px-3 pb-8 mt-10 mb-4 border-y-2"
+        class="flex flex-col md:justify-between md:items-stretch md:flex-row pt-6 md:pt-20 px-3 pb-8 mt-10 border-y-2"
         :class="borderClass"
       >
         <div class="flex flex-col gap-2">
@@ -25,8 +27,14 @@ const { borderClass } = useThemeBorder()
           </p>
         </div>
 
-        <div class="hidden md:block md:border-l-2 px-5" :class="borderClass">
-          <nav class="flex flex-col md:gap-2 text-[14px] font-medium tracking-[0.09em]">
+        <div
+          class="hidden md:flex md:items-center md:justify-center md:border-l-2 pl-9"
+          :class="borderClass"
+        >
+          <nav
+            :aria-label="$t('footer.navigationLabel')"
+            class="flex flex-col md:gap-2 text-[14px] font-semibold tracking-[0.09em]"
+          >
             <a href="#home">{{ $t('footer.footerHome') }}</a>
             <a href="#about">{{ $t('footer.footerAbout') }}</a>
             <a href="#projects">{{ $t('footer.footerProjects') }}</a>
@@ -35,7 +43,7 @@ const { borderClass } = useThemeBorder()
         </div>
 
         <div class="flex flex-col gap-4 md:border-l-2 md:px-5" :class="borderClass">
-          <h3 class="hidden md:block text-[20px] font-medium">
+          <h3 class="hidden md:block text-[20px] font-semibold">
             {{ $t('footer.mediaLinksTitle') }}
           </h3>
           <div class="flex md:justify-center md:items-center gap-4 pt-3">
@@ -57,6 +65,14 @@ const { borderClass } = useThemeBorder()
           </div>
         </div>
       </div>
-    </div>
+      <div>
+        <p class="text-sm pt-2">
+          <span class="block sm:inline"> © {{ currentYear }} {{ $t('footer.rights') }} </span>
+          <span class="block sm:inline">
+            {{ $t('footer.name') }}
+          </span>
+        </p>
+      </div>
+    </footer>
   </Container>
 </template>

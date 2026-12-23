@@ -11,9 +11,12 @@ import ProjectsView from './views/ProjectsView.vue'
     class="min-h-screen bg-bg-light text-text-light dark:bg-bg-dark dark:text-text-dark transition-colors duration-300 font-roboto"
   >
     <HomeView />
-    <AboutView />
-    <ProjectsView />
-    <ContactView />
+    <main>
+      <AboutView />
+      <ProjectsView />
+      <ContactView />
+    </main>
+
     <FooterView />
   </div>
 </template>

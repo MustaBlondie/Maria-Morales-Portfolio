@@ -23,7 +23,7 @@ useScrollLock(isMenuOpen)
 
 <template>
   <Container>
-    <div
+    <header
       id="home"
       class="w-full max-w-[1100px] mx-auto flex flex-1 items-center justify-between pt-9 px-3 border-b"
       :class="borderClass"
@@ -45,7 +45,7 @@ useScrollLock(isMenuOpen)
           </button>
         </div>
       </div>
-    </div>
+    </header>
     <Hero />
 
     <MobileMenu v-if="isMenuOpen" @close="isMenuOpen = false" />

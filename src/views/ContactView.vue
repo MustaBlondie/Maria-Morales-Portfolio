@@ -69,7 +69,7 @@ async function handleSubmit() {
 
 <template>
   <Container>
-    <div
+    <section
       id="contact"
       class="w-full max-w-[1100px] px-3 md:py-16 flex flex-col items-center md:flex-row gap-6 md:gap-12"
     >
@@ -159,6 +159,6 @@ async function handleSubmit() {
           </p>
         </form>
       </div>
-    </div>
+    </section>
   </Container>
 </template>

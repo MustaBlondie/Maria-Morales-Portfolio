@@ -8,7 +8,10 @@ const { hoverUnderlineClass } = useThemeHoverUnderline()
     <div
       class="max-[900px]:hidden max-w-[1108px] h-[81px] px-6 sm:px-12 lg:px-[100px] flex items-center justify-center"
     >
-      <nav class="flex gap-12 w-full text-[20px] font-extrabold tracking-[0.09em]">
+      <nav
+        :aria-label="$t('nav.mainNavigation')"
+        class="flex gap-12 w-full text-[20px] font-extrabold tracking-[0.09em]"
+      >
         <a href="#home" :class="hoverUnderlineClass">{{ $t('nav.home') }}</a>
         <a href="#about" :class="hoverUnderlineClass">{{ $t('nav.about') }}</a>
         <a href="#projects" :class="hoverUnderlineClass">{{ $t('nav.projects') }}</a>
